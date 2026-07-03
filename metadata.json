@@ -1,0 +1,6 @@
+{
+  "name": "MataCare",
+  "description": "A highly robust, offline-first, and discreet women's health and cycle tracking application featuring privacy security locks, premium analysis, and SQLite persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
